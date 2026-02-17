@@ -1,0 +1,7 @@
+{
+  "name": "Skin Health Stratification System",
+  "description": "An AI-powered (simulated) platform for dermatological risk assessment, lifestyle analysis, and skin health tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
